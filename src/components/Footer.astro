@@ -8,7 +8,7 @@
 //   3. Company       → About, Blog, FAQ, Contact
 //   4. Hours         → operating hours
 //
-// BOTTOM BAR: copyright, site credit, and legal links (Terms, Privacy, Disclaimer)
+// BOTTOM BAR: copyright, hosted Gotham Web Dev badge, and legal links (Terms, Privacy, Disclaimer)
 //
 // TO UPDATE HOURS: edit the .hours-list <li> items in the HTML
 // TO UPDATE PHONE/EMAIL: change the <a href="tel:"> and <a href="mailto:"> values
@@ -91,7 +91,7 @@ const year = new Date().getFullYear();
   <div class="footer-bottom">
     <div class="container footer-bottom-inner">
       <p class="footer-copy">&copy; {year} Abco Landscaping &amp; Construction &middot; All Rights Reserved</p>
-      <p class="footer-credit">Site by <a href="https://GothamWebDev.com" target="_blank" rel="noopener noreferrer" title="Visit GothamWebDev">GothamWebDev.com</a></p>
+      <p class="footer-credit"><link rel="stylesheet" href="https://gothamwebdev.com/footer-credit/badge.css"><a class="gwd-badge" href="https://gothamwebdev.com/?utm_source=abcoguys.com&amp;utm_medium=referral-client&amp;utm_campaign=built-by-badge&amp;utm_content=footer"><span class="gwd-by">Built by</span> <span class="gwd-name">Gotham <span class="gwd-gold">Web Dev</span></span></a></p>
       <nav class="footer-legal" aria-label="Legal links">
         <a href={`${base}terms-of-use`} title="Terms of Use">Terms of Use</a>
         <a href={`${base}privacy-policy`} title="Privacy Policy">Privacy Policy</a>
@@ -221,13 +221,6 @@ const year = new Date().getFullYear();
     justify-self: center;
     text-align: center;
   }
-  .footer-credit a {
-    color: var(--color-gold);
-    font-weight: 700;
-    text-decoration: none;
-    transition: color 0.2s;
-  }
-  .footer-credit a:hover { color: var(--color-gold-hov); }
   .footer-legal {
     display: flex;
     gap: 1.5rem;
